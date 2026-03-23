@@ -1,0 +1,10 @@
+﻿spring:
+  application:
+    name: archnat-core
+  profiles:
+    active: local
+  datasource:
+    url: jdbc:mysql://localhost:3306/archnat?serverTimezone=Asia/Seoul
+    username: archnat
+    password: archnat_dev
+    driver-class-name: com.mysql.cj.jdbc.Driver

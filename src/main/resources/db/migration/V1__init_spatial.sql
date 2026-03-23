@@ -1,0 +1,7 @@
+﻿-- Archnat Spatial Schema
+CREATE TABLE users (
+    id BIGINT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    handle VARCHAR(40) NOT NULL,
+    expert_tier ENUM('NONE','JUNIOR','SENIOR','MASTER') DEFAULT 'NONE',
+    points BIGINT DEFAULT 0
+) ENGINE=InnoDB;
